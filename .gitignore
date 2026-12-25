@@ -1,0 +1,11 @@
+# NetBeans build & private files
+build/
+dist/
+nbproject/private/
+*.class
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
